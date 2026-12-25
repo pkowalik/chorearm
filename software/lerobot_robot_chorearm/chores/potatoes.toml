@@ -1,0 +1,16 @@
+title = "Peel potatoes"
+task = "Move the potatoes from the tray into the peeler"
+kind = "food"
+tool = "fingers"
+why = "Peeler cuts, and the same wrist turn hundreds of times"
+you = ["Wash the potatoes and pick ones under 150 g", "Shut the peeler's lid, plug it in and start it", "Unplug it, then take the potatoes out and rinse them"]
+arm = ["Picks up a potato", "Lowers it into the open, switched-off peeler", "Goes back for the next one"]
+vary = ["Where each potato lies", "Round, long, big and small ones", "Wet and dry ones", "One to six on the tray"]
+before = ["Use a drum peeler that won't run with its lid open", "Keep it unplugged while the arm loads it", "Put clean silicone covers on the fingers"]
+after = ["Wash the covers and tray in hot soapy water"]
+done = "The tray is empty and the potatoes are in the drum"
+box = [[60, 330], [-260, 260], [15, 330]]
+carry = 150
+speed = 40
+push = 25
+episode_s = 25

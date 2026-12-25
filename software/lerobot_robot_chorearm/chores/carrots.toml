@@ -1,0 +1,20 @@
+title = "Slice carrots"
+task = "Put the carrot in the slicer chute and push it down with the pusher"
+kind = "food"
+tool = "food pusher"
+why = "Knife cuts, and a sore wrist from chopping pounds of vegetables"
+you = ["Wash, trim and halve the carrots", "Lay them on the tray", "Fit the bowl and lid, then switch the slicer on", "Switch it off and unplug it before anyone reaches in"]
+arm = ["Picks up a carrot", "Drops it in the chute", "Pushes it down with the pusher, never with its fingers"]
+vary = ["Where each carrot lies and which way it points", "Thick and thin ones", "One to five on the tray", "Lamp on and lamp off"]
+before = ["Buy a slicer that won't run with its lid off", "Measure the chute, and set keep_out in the chore file to match", "Teach with the slicer unplugged until the arm gets 20 in a row", "Put clean silicone covers on the fingers"]
+after = ["Unplug the slicer", "Wash the covers, pusher and tray in hot soapy water"]
+done = "The tray is empty and every carrot went down the chute"
+box = [[60, 370], [-330, 330], [6, 330]]
+# The slicer stands in this space, so the fingers must stay above it.
+# Set the last number to your chute's height plus 15.
+keep_out = [[40, 400], [-400, -70], [-50, 145]]
+point = "fingers"  # the pusher hangs about 60 mm lower
+carry = 160
+speed = 40
+push = 25
+episode_s = 30

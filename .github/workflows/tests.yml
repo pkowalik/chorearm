@@ -1,0 +1,35 @@
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  software:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install "./software[dev]"
+      - run: python -m pytest -q
+        working-directory: software
+      - run: chorearm simulate
+  lerobot:
+    # The whole path with the real LeRobot: teach, train and run the practice arm
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install "./software[robot,dev]"
+      - run: python -m pytest -q
+        working-directory: software
+      - run: chorearm teach practice --practice --episodes 2
+      - run: chorearm train practice --practice --device cpu --steps 2
+      - run: chorearm run practice --practice --device cpu --minutes 0.2
