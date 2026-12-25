@@ -28,7 +28,7 @@ chorearm train practice --practice
 chorearm run practice --practice
 ```
 
-Now you know what each step looks like.
+Now you know what each step looks like. Don't expect a perfect model. In our test, 30 tries and a short training of a cut-down ACT model (2,000 steps, about 35 minutes with no graphics card) fed 3 pieces in 90 seconds. The simulated teacher feeds about 15. The same model fed **none** when the computer was too busy to keep up, at 6 moves a second in place of 30. So close other programs while it runs.
 
 ## 1. Set the scene
 

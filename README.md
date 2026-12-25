@@ -6,7 +6,7 @@ Move a small leader arm to do the chore yourself about 50 times. ChoreArm record
 
 ![ChoreArm with its tools](docs/images/robot.png)
 
-> **Status: a first design.** Nobody has printed or built one yet, and no model has been trained for a real chore. The parts were checked in software, and the whole teach, train and run path was tested on a simulated arm. Expect to adjust things, and please [tell us what you find](CONTRIBUTING.md).
+> **Status: a first design.** Nobody has printed or built one yet, and no model has been trained for a real chore. The parts were checked in software, and the whole teach, train and run path was tested on a simulated arm, where a briefly trained model [fed 3 pieces in 90 seconds](docs/TRAINING.md#0-practice-without-the-arm). Expect to adjust things, and please [tell us what you find](CONTRIBUTING.md).
 
 ## What it does
 
